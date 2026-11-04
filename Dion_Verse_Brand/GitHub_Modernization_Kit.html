@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dion-verse GitHub Modernization Kit</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-6 max-w-5xl mx-auto space-y-6">
+
+  <!-- Header Banner -->
+  <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 shadow-sm flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+    <div class="space-y-1">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+          Antigravity Interactive Kit
+        </span>
+        <span class="text-xs text-[var(--muted-foreground)]">Updated Nov 2026</span>
+      </div>
+      <h1 class="text-2xl font-bold tracking-tight text-[var(--foreground)]">🌌 Dion-verse GitHub Modernization Kit</h1>
+      <p class="text-sm text-[var(--muted-foreground)]">Production-ready brand overhaul, avatars, bio configurations, and profile showcase.</p>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="https://github.com/settings/profile" target="_blank" rel="noopener noreferrer" 
+         class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg text-sm font-medium transition-colors shadow-sm inline-flex items-center gap-2">
+        <span>Open GitHub Settings</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Section 1: Profile Avatars -->
+  <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 shadow-sm space-y-4">
+    <div class="border-b border-[var(--border)] pb-3">
+      <h2 class="text-lg font-semibold text-[var(--foreground)] flex items-center gap-2">
+        <span>📸</span> 1. Brand Profile Avatars
+      </h2>
+      <p class="text-sm text-[var(--muted-foreground)]">Generated cyber-neon multiverse avatars to replace the outdated avatar.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Option 1 -->
+      <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-3">
+        <div class="flex items-center gap-4">
+          <img src="option1_minimal_portal.jpg" alt="Option 1 Avatar" class="w-20 h-20 rounded-full border-2 border-cyan-500/50 shadow-md object-cover bg-black" />
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="font-medium text-sm text-[var(--foreground)]">Option 1: Multiverse Portal</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 font-semibold border border-emerald-500/20">Recommended</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">Clean monogram 'D' forming a dimensional portal with neon cyan & magenta glow. Crisp at 32px.</p>
+          </div>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] bg-[var(--card)] p-2.5 rounded-lg border border-[var(--border)]">
+          <strong>Path:</strong> <code>Dion_Verse_Brand\option1_minimal_portal.jpg</code>
+        </div>
+      </div>
+
+      <!-- Option 2 -->
+      <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-3">
+        <div class="flex items-center gap-4">
+          <img src="option2_cosmic_rings.jpg" alt="Option 2 Avatar" class="w-20 h-20 rounded-full border-2 border-indigo-500/50 shadow-md object-cover bg-black" />
+          <div class="space-y-1">
+            <span class="font-medium text-sm text-[var(--foreground)]">Option 2: 3D Cosmic Rings Core</span>
+            <p class="text-xs text-[var(--muted-foreground)]">Metallic futuristic 3D 'D' enclosed within planetary orbital rings and cybernetic mesh.</p>
+          </div>
+        </div>
+        <div class="text-xs text-[var(--muted-foreground)] bg-[var(--card)] p-2.5 rounded-lg border border-[var(--border)]">
+          <strong>Path:</strong> <code>Dion_Verse_Brand\option2_cosmic_rings.jpg</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Profile Details & Bios -->
+  <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 shadow-sm space-y-5">
+    <div class="border-b border-[var(--border)] pb-3">
+      <h2 class="text-lg font-semibold text-[var(--foreground)] flex items-center gap-2">
+        <span>⚙️</span> 2. Profile Details & Bio Settings
+      </h2>
+      <p class="text-sm text-[var(--muted-foreground)]">Click any copy button to immediately copy the recommended setting to your clipboard.</p>
+    </div>
+
+    <!-- Details Table Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="p-3 bg-[var(--background)] border border-[var(--border)] rounded-xl flex items-center justify-between">
+        <div>
+          <span class="text-xs text-[var(--muted-foreground)] uppercase tracking-wider font-semibold">Name</span>
+          <p class="text-sm font-medium text-[var(--foreground)]" id="val-name">Dawda Mbowe (Dion-verse)</p>
+        </div>
+        <button onclick="copyText('val-name', this)" class="px-2.5 py-1 text-xs bg-[var(--card)] hover:bg-[var(--border)] border border-[var(--border)] rounded text-[var(--foreground)] font-medium transition-colors">Copy</button>
+      </div>
+
+      <div class="p-3 bg-[var(--background)] border border-[var(--border)] rounded-xl flex items-center justify-between">
+        <div>
+          <span class="text-xs text-[var(--muted-foreground)] uppercase tracking-wider font-semibold">Company</span>
+          <p class="text-sm font-medium text-[var(--foreground)]" id="val-company">Dion-verse</p>
+        </div>
+        <button onclick="copyText('val-company', this)" class="px-2.5 py-1 text-xs bg-[var(--card)] hover:bg-[var(--border)] border border-[var(--border)] rounded text-[var(--foreground)] font-medium transition-colors">Copy</button>
+      </div>
+
+      <div class="p-3 bg-[var(--background)] border border-[var(--border)] rounded-xl flex items-center justify-between">
+        <div>
+          <span class="text-xs text-[var(--muted-foreground)] uppercase tracking-wider font-semibold">Location</span>
+          <p class="text-sm font-medium text-[var(--foreground)]" id="val-loc">The Gambia 🇬🇲</p>
+        </div>
+        <button onclick="copyText('val-loc', this)" class="px-2.5 py-1 text-xs bg-[var(--card)] hover:bg-[var(--border)] border border-[var(--border)] rounded text-[var(--foreground)] font-medium transition-colors">Copy</button>
+      </div>
+
+      <div class="p-3 bg-[var(--background)] border border-[var(--border)] rounded-xl flex items-center justify-between">
+        <div>
+          <span class="text-xs text-[var(--muted-foreground)] uppercase tracking-wider font-semibold">Website</span>
+          <p class="text-sm font-medium text-[var(--foreground)]" id="val-site">https://instagram.com/dion_verse</p>
+        </div>
+        <button onclick="copyText('val-site', this)" class="px-2.5 py-1 text-xs bg-[var(--card)] hover:bg-[var(--border)] border border-[var(--border)] rounded text-[var(--foreground)] font-medium transition-colors">Copy</button>
+      </div>
+    </div>
+
+    <!-- Bio Selections -->
+    <div class="space-y-3 pt-2">
+      <span class="text-xs font-semibold text-[var(--muted-foreground)] uppercase tracking-wider">Select a Bio Option (under GitHub's 160 char limit):</span>
+      
+      <div class="space-y-3">
+        <!-- Bio 1 -->
+        <div class="p-4 bg-[var(--background)] border border-[var(--border)] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-indigo-400">Option A (Creator & Developer)</span>
+              <span class="text-xs text-[var(--muted-foreground)]">91 chars</span>
+            </div>
+            <p class="text-sm text-[var(--foreground)] font-mono" id="bio-a">Building in the multiverse of code & AI 🌌 | Full-Stack & Systems | Tech Creator @Dion_verse</p>
+          </div>
+          <button onclick="copyText('bio-a', this)" class="px-3 py-1.5 text-xs bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-colors shrink-0">Copy Bio</button>
+        </div>
+
+        <!-- Bio 2 -->
+        <div class="p-4 bg-[var(--background)] border border-[var(--border)] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-cyan-400">Option B (SaaS & Open-Source)</span>
+              <span class="text-xs text-[var(--muted-foreground)]">92 chars</span>
+            </div>
+            <p class="text-sm text-[var(--foreground)] font-mono" id="bio-b">Architecting open-source systems, SaaS & dev tools 🚀 | Creating tech content @Dion_verse</p>
+          </div>
+          <button onclick="copyText('bio-b', this)" class="px-3 py-1.5 text-xs bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-colors shrink-0">Copy Bio</button>
+        </div>
+
+        <!-- Bio 3 -->
+        <div class="p-4 bg-[var(--background)] border border-[var(--border)] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-amber-400">Option C (Sleek & Minimalist)</span>
+              <span class="text-xs text-[var(--muted-foreground)]">81 chars</span>
+            </div>
+            <p class="text-sm text-[var(--foreground)] font-mono" id="bio-c">Software Engineer & Creator ⚡ Exploring software, cloud & AI in the Dion-verse.</p>
+          </div>
+          <button onclick="copyText('bio-c', this)" class="px-3 py-1.5 text-xs bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-colors shrink-0">Copy Bio</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Special Profile Showcase README -->
+  <section class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 shadow-sm space-y-5">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-[var(--border)] gap-2">
+      <div>
+        <h2 class="text-lg font-semibold text-[var(--foreground)] flex items-center gap-2">
+          <span>✨</span> 3. Profile Showcase README (Live Preview)
+        </h2>
+        <p class="text-sm text-[var(--muted-foreground)]">Target repo: <code>https://github.com/Dion-verse/Dion-verse</code></p>
+      </div>
+      <button onclick="copyReadme(this)" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-sm font-semibold transition-colors shadow-sm inline-flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+        <span>Copy Full README Content</span>
+      </button>
+    </div>
+
+    <!-- Live Rendered Preview Card -->
+    <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-6 text-center space-y-6">
+      <div class="space-y-2">
+        <h3 class="text-2xl font-bold text-[var(--foreground)]">🌌 Welcome to the Dion-verse</h3>
+        <p class="text-sm font-semibold text-[var(--muted-foreground)]">Software Engineer & Tech Creator</p>
+        
+        <!-- Social Badges Preview -->
+        <div class="flex flex-wrap justify-center gap-2 pt-2">
+          <a href="https://instagram.com/dion_verse" target="_blank" class="hover:opacity-90 transition-opacity">
+            <img src="https://img.shields.io/badge/Instagram-@dion__verse-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" class="h-7" />
+          </a>
+          <a href="https://youtube.com/@Dion_verse" target="_blank" class="hover:opacity-90 transition-opacity">
+            <img src="https://img.shields.io/badge/YouTube-@Dion__verse-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" class="h-7" />
+          </a>
+          <a href="https://tiktok.com/@dion_verse" target="_blank" class="hover:opacity-90 transition-opacity">
+            <img src="https://img.shields.io/badge/TikTok-@dion__verse-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" class="h-7" />
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-[var(--border)] pt-4 text-left space-y-3">
+        <h4 class="text-sm font-bold text-[var(--foreground)] uppercase tracking-wider">🛸 About Me</h4>
+        <ul class="text-sm text-[var(--muted-foreground)] space-y-2">
+          <li>🔭 <strong>Building:</strong> Modern web apps, open-source developer tooling, and SaaS solutions.</li>
+          <li>⚡ <strong>Featured Projects:</strong> Creator of OpenAuth, ShopMax, and AntigravityManager.</li>
+          <li>🎥 <strong>Content:</strong> Creating developer tutorials, tech breakdowns, and coding tips across the Dion-verse ecosystem.</li>
+          <li>📍 <strong>Based in:</strong> The Gambia 🇬🇲</li>
+          <li>📫 <strong>Connect:</strong> <a href="mailto:dawdambowe90@gmail.com" class="text-indigo-400 underline">dawdambowe90@gmail.com</a> or DM on Instagram <a href="https://instagram.com/dion_verse" class="text-indigo-400 underline">@dion_verse</a></li>
+        </ul>
+      </div>
+
+      <div class="border-t border-[var(--border)] pt-4 text-center space-y-3">
+        <h4 class="text-sm font-bold text-[var(--foreground)] uppercase tracking-wider">🛠️ Tech Arsenal</h4>
+        <div class="flex justify-center overflow-x-auto py-2">
+          <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nextjs,python,tailwind,git,github,vscode,docker,linux" alt="Tech Stack" class="max-w-full h-11" />
+        </div>
+      </div>
+
+      <div class="border-t border-[var(--border)] pt-4 text-center space-y-3">
+        <h4 class="text-sm font-bold text-[var(--foreground)] uppercase tracking-wider">📊 GitHub Activity & Metrics</h4>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 py-2">
+          <img src="https://github-readme-stats.vercel.app/api?username=Dion-verse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dion-verse Stats" class="max-w-full rounded-lg" />
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dion-verse&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" class="max-w-full rounded-lg" />
+        </div>
+        <div class="flex justify-center py-1">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dion-verse&theme=tokyonight&hide_border=true" alt="Dion-verse Streak" class="max-w-full rounded-lg" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden README text for clipboard copying -->
+  <textarea id="full-readme-code" class="hidden">
+<div align="center">
+
+  <h1>🌌 Welcome to the Dion-verse</h1>
+  <p><strong>Software Engineer & Tech Creator</strong></p>
+
+  <p>
+    <a href="https://instagram.com/dion_verse"><img src="https://img.shields.io/badge/Instagram-@dion__verse-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://youtube.com/@Dion_verse"><img src="https://img.shields.io/badge/YouTube-@Dion__verse-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+    <a href="https://tiktok.com/@dion_verse"><img src="https://img.shields.io/badge/TikTok-@dion__verse-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  </p>
+
+</div>
+
+---
+
+### 🛸 About Me
+
+- 🔭 **Building:** Modern web apps, open-source developer tooling, and SaaS solutions.
+- ⚡ **Featured Projects:** Creator of [OpenAuth](https://github.com/Dion-verse/OpenAuth), [ShopMax](https://github.com/Dion-verse/ShopMax), and [AntigravityManager](https://github.com/Dion-verse/AntigravityManager).
+- 🎥 **Content:** Creating developer tutorials, tech breakdowns, and coding tips across the **Dion-verse** ecosystem.
+- 📍 **Based in:** The Gambia 🇬🇲
+- 📫 **Connect:** Reach out via [dawdambowe90@gmail.com](mailto:dawdambowe90@gmail.com) or DM on Instagram [@dion_verse](https://instagram.com/dion_verse).
+
+---
+
+### 🛠️ Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nextjs,python,tailwind,git,github,vscode,docker,linux" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub Activity & Metrics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dion-verse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dion-verse Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dion-verse&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dion-verse&theme=tokyonight&hide_border=true" alt="Dion-verse Streak" />
+</p>
+
+---
+
+<div align="center">
+  <sub>Designed for the <strong>Dion-verse</strong> digital ecosystem. Connect across all channels @Dion_verse.</sub>
+</div>
+  </textarea>
+
+  <script>
+    function copyText(elementId, btn) {
+      const text = document.getElementById(elementId).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const originalText = btn.innerText;
+        btn.innerText = 'Copied!';
+        btn.classList.add('bg-emerald-600', 'text-white');
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.classList.remove('bg-emerald-600', 'text-white');
+        }, 1800);
+      });
+    }
+
+    function copyReadme(btn) {
+      const code = document.getElementById('full-readme-code').value.trim();
+      navigator.clipboard.writeText(code).then(() => {
+        const originalHtml = btn.innerHTML;
+        btn.innerHTML = '<span>✓ Copied to Clipboard!</span>';
+        btn.classList.remove('bg-emerald-600');
+        btn.classList.add('bg-emerald-500');
+        setTimeout(() => {
+          btn.innerHTML = originalHtml;
+          btn.classList.remove('bg-emerald-500');
+          btn.classList.add('bg-emerald-600');
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
